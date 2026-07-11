@@ -1,6 +1,6 @@
-# NCLEX Lab Values Trainer
+# Nursing Pharmacology Flashcards (NCLEX Lab Values & Drug Levels)
 
-A free active-recall flashcard trainer for the lab values and therapeutic drug levels the NCLEX tests most. See the name, recall the range, flip the card, and grade yourself.
+Free, Quizlet-style **nursing pharmacology flashcards** for the NCLEX lab values and therapeutic drug levels: active recall by design. See the name, recall the range, flip the card, and grade yourself.
 
 **Start the trainer:** https://foundagenttest.github.io/nclex-lab-values-trainer/
 
